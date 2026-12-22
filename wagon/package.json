@@ -1,0 +1,136 @@
+{
+  "name": "wagon",
+  "author": "Andrew",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@rebble/clay": "1.1.0"
+  },
+  "pebble": {
+    "displayName": "The Folding Road",
+    "uuid": "ad341019-3a7e-49cd-8b4f-a5a57e3bca7b",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": [
+      "location",
+      "configurable"
+    ],
+    "messageKeys": [
+      "Ready",
+      "NeedData",
+      "Quiet",
+      "Place",
+      "Zip",
+      "NightHour"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_HE_20",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_24",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_28",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_36",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_15",
+          "file": "fonts/LiberationSans-Regular.ttf",
+          "characterRegex": "[ -~]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_17",
+          "file": "fonts/LiberationSans-Regular.ttf",
+          "characterRegex": "[ -~]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_19",
+          "file": "fonts/LiberationSans-Regular.ttf",
+          "characterRegex": "[ -~]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_23",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[ -~]"
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_WAGON_1",
+          "file": "images/wagon_1.png",
+          "memoryFormat": "Smallest"
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_WAGON_2",
+          "file": "images/wagon_2.png",
+          "memoryFormat": "Smallest"
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_TREE",
+          "file": "images/tree.png",
+          "memoryFormat": "Smallest"
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_DRIFT",
+          "file": "images/drift.png",
+          "memoryFormat": "Smallest"
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_TOWN",
+          "file": "images/town.png",
+          "memoryFormat": "Smallest"
+        }
+      ]
+    },
+    "usesPermissions": [
+      {
+        "name": "Location",
+        "reason": "To find when Shabbat begins where you are",
+        "required": false
+      },
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "www.hebcal.com"
+          ]
+        },
+        "reason": "To look up candle lighting times",
+        "required": true
+      }
+    ]
+  }
+}

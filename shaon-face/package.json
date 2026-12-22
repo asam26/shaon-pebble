@@ -1,0 +1,83 @@
+{
+  "name": "shaon-face",
+  "author": "Andrew",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@rebble/clay": "1.1.0"
+  },
+  "pebble": {
+    "displayName": "Shaon Face",
+    "uuid": "e8b64436-6d75-4149-9841-70f7e118223a",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "location",
+      "configurable"
+    ],
+    "messageKeys": [
+      "Sun",
+      "Hebrew",
+      "NeedData",
+      "Place",
+      "Zip",
+      "NightHour",
+      "Ready"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_HE_24",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_TIME_48",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת:]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_NUM_17",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_TIME_36",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[0-9:]"
+        }
+      ]
+    },
+    "usesPermissions": [
+      {
+        "name": "Location",
+        "reason": "To find sunrise and sunset where you are",
+        "required": false
+      },
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "www.hebcal.com"
+          ]
+        },
+        "reason": "To look up sunrise and sunset",
+        "required": true
+      }
+    ]
+  }
+}
