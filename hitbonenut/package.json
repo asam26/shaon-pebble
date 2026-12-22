@@ -1,0 +1,178 @@
+{
+  "name": "hitbonenut",
+  "author": "Andrew",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@rebble/clay": "1.1.0",
+    "geomagnetism": "0.2.0"
+  },
+  "pebble": {
+    "displayName": "Hitbonenut",
+    "uuid": "e844b16b-3cf0-40fb-a0d3-241504b5ca60",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": [
+      "location",
+      "configurable"
+    ],
+    "messageKeys": [
+      "Ready",
+      "NeedData",
+      "Zmanim",
+      "Quiet",
+      "Israel",
+      "Parashot",
+      "Mizrach",
+      "Place",
+      "Zip",
+      "Customs",
+      "NightHour"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_HE_20",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_22",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_24",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_28",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_32",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_36",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״־,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_44",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[בנחת]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_80",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[יהוכלמס]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_LETTER_108",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[אבגדהוזחטיכלמנסעפצקרשת]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_15",
+          "file": "fonts/LiberationSans-Regular.ttf",
+          "characterRegex": "[ -~—]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_17",
+          "file": "fonts/LiberationSans-Regular.ttf",
+          "characterRegex": "[ -~—]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_19",
+          "file": "fonts/LiberationSans-Regular.ttf",
+          "characterRegex": "[ -~—]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_22",
+          "file": "fonts/LiberationSans-Regular.ttf",
+          "characterRegex": "[ -~—]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_15",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[ -~]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_17",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[ -~]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_20",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[ -~]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_23",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[ -~]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_30",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[A-Za-z ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_68",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[0-9]"
+        }
+      ]
+    },
+    "usesPermissions": [
+      {
+        "name": "Location",
+        "reason": "To find the prayer times where you are and the direction of Jerusalem",
+        "required": false
+      },
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "www.hebcal.com"
+          ]
+        },
+        "reason": "To look up the prayer times, candle lighting and the week's parasha",
+        "required": true
+      }
+    ]
+  }
+}

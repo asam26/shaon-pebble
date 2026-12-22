@@ -1,0 +1,159 @@
+{
+  "name": "shaon",
+  "author": "Andrew",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@rebble/clay": "1.1.0"
+  },
+  "pebble": {
+    "displayName": "Shaon",
+    "uuid": "eca489c9-960d-409c-ae0b-db14d8a12222",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": [
+      "location",
+      "configurable",
+      "health"
+    ],
+    "messageKeys": [
+      "Ready",
+      "NeedData",
+      "Zmanim",
+      "Quiet",
+      "Israel",
+      "Weather",
+      "Location",
+      "Levana",
+      "Place",
+      "Zip",
+      "Shema",
+      "Units",
+      "NightHour"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_HE_20",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_24",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_28",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_34",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_44",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת׳״,.: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_70",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[א-ת]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_HE_LETTER_108",
+          "file": "fonts/FrankRuhlLibre-Medium.ttf",
+          "characterRegex": "[הוזחטילנסעצק]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_15",
+          "file": "fonts/LiberationSans-Regular.ttf",
+          "characterRegex": "[ -~°]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_15",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[ -~°]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_20",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[ -~°]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_28",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[ -~°]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_44",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[0-9a-z:,°\\- ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_EN_BOLD_62",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "characterRegex": "[0-9:]"
+        }
+      ]
+    },
+    "usesPermissions": [
+      {
+        "name": "Location",
+        "reason": "To find the sunrise, sunset and prayer times where you are",
+        "required": false
+      },
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "www.hebcal.com"
+          ]
+        },
+        "reason": "To look up the times and candle lighting",
+        "required": true
+      },
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "api.open-meteo.com"
+          ]
+        },
+        "reason": "To get the weather",
+        "required": false
+      },
+      {
+        "name": "Health",
+        "reason": "To show today's steps on their own page",
+        "required": false
+      }
+    ]
+  }
+}
